@@ -1,0 +1,33 @@
+# Credenciales y configuracion privada
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Archivos temporales
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Datos de terceros
+/datos_crudos/
+/pruebas_fuentes/
+/datos_procesados/
+
+# Evidencias y respaldos
+/evidencias/
+/validaciones_scripts/
+
+# Archivos comprimidos
+*.zip
