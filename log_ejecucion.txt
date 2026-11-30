@@ -1,0 +1,91 @@
+REGISTRO RESUMIDO DE REPRODUCIBILIDAD - S12
+
+Validacion: 30/11/2026
+Modalidad: reproduccion con originales almacenados.
+Cuatro scripts con codigo de salida 0 informado en Colab.
+Observaciones: 13908
+Variables: 50
+Duplicados: 0
+Rendimientos robustos: 13466
+SHA-256: a7c2aeedf4b64325423880492ebcbc2967383dc7c59f7bf6c7303c6913bd4527
+Hash identico al notebook: True
+
+El registro completo se conserva en el paquete academico.
+
+ETAPAS DE EJECUCION REGISTRADAS:
+
+01_extraccion_api.py
+[2026-11-30T11:18:05.690626-05:00] INICIO extraer_peru
+[2026-11-30T11:18:06.280995-05:00] FIN extraer_peru
+[2026-11-30T11:18:06.281028-05:00] INICIO extraer_mexico
+[2026-11-30T11:18:06.630046-05:00] FIN extraer_mexico
+[2026-11-30T11:18:06.630083-05:00] INICIO respuestas_octubre
+[2026-11-30T11:18:06.715205-05:00] FIN respuestas_octubre
+
+02_scraping_web.py
+[2026-11-30T11:18:06.935537-05:00] INICIO extraer_web
+[2026-11-30T11:18:11.448293-05:00] FIN extraer_web
+
+03_limpieza_datos.py
+[2026-11-30T11:18:11.911588-05:00] INICIO comprobar_originales
+[2026-11-30T11:18:11.959347-05:00] FIN comprobar_originales
+[2026-11-30T11:18:11.959388-05:00] INICIO validar_peru
+[2026-11-30T11:18:13.314063-05:00] FIN validar_peru
+[2026-11-30T11:18:13.314112-05:00] INICIO continuidad_peru
+[2026-11-30T11:18:13.515879-05:00] FIN continuidad_peru
+[2026-11-30T11:18:13.515906-05:00] INICIO validar_variaciones_peru
+[2026-11-30T11:18:13.667093-05:00] FIN validar_variaciones_peru
+[2026-11-30T11:18:13.667118-05:00] INICIO extraer_excel_colombia
+[2026-11-30T11:18:14.785141-05:00] FIN extraer_excel_colombia
+[2026-11-30T11:18:14.785179-05:00] INICIO contrastar_colombia_2013
+[2026-11-30T11:18:15.124626-05:00] FIN contrastar_colombia_2013
+[2026-11-30T11:18:15.124648-05:00] INICIO extraer_colombia_2012
+[2026-11-30T11:18:16.002517-05:00] FIN extraer_colombia_2012
+[2026-11-30T11:18:16.002539-05:00] INICIO consolidar_colombia
+[2026-11-30T11:18:16.095210-05:00] FIN consolidar_colombia
+[2026-11-30T11:18:16.095248-05:00] INICIO validar_chile
+[2026-11-30T11:18:16.199331-05:00] FIN validar_chile
+[2026-11-30T11:18:16.199358-05:00] INICIO consolidar_region
+[2026-11-30T11:18:16.544266-05:00] FIN consolidar_region
+[2026-11-30T11:18:16.544299-05:00] INICIO revisar_fechas_criticas
+[2026-11-30T11:18:16.692339-05:00] FIN revisar_fechas_criticas
+[2026-11-30T11:18:16.692359-05:00] INICIO recuperar_peru
+[2026-11-30T11:18:16.885713-05:00] FIN recuperar_peru
+[2026-11-30T11:18:16.885734-05:00] INICIO integrar_peru
+[2026-11-30T11:18:17.121584-05:00] FIN integrar_peru
+[2026-11-30T11:18:17.121615-05:00] INICIO integrar_colombia_2012
+[2026-11-30T11:18:17.338063-05:00] FIN integrar_colombia_2012
+[2026-11-30T11:18:17.338095-05:00] INICIO resolver_octubre
+[2026-11-30T11:18:17.510790-05:00] FIN resolver_octubre
+[2026-11-30T11:18:17.510817-05:00] INICIO rendimientos_antes_correccion
+[2026-11-30T11:18:18.278100-05:00] FIN rendimientos_antes_correccion
+[2026-11-30T11:18:18.278152-05:00] INICIO corregir_colombia_2022
+[2026-11-30T11:18:18.604273-05:00] FIN corregir_colombia_2022
+[2026-11-30T11:18:18.604303-05:00] INICIO recalcular_rendimientos
+[2026-11-30T11:18:19.095792-05:00] FIN recalcular_rendimientos
+[2026-11-30T11:18:19.095834-05:00] INICIO auditoria_fuentes
+[2026-11-30T11:18:19.695117-05:00] FIN auditoria_fuentes
+[2026-11-30T11:18:19.695146-05:00] INICIO contraste_peru
+[2026-11-30T11:18:20.911713-05:00] FIN contraste_peru
+[2026-11-30T11:18:20.911739-05:00] INICIO clasificar_muestra_robusta
+[2026-11-30T11:18:21.413626-05:00] FIN clasificar_muestra_robusta
+[2026-11-30T11:18:21.413666-05:00] INICIO exportar_base_procesada
+[2026-11-30T11:18:22.395402-05:00] FIN exportar_base_procesada
+
+04_analisis.py
+[2026-11-30T11:18:22.632553-05:00] INICIO verificar_base
+[2026-11-30T11:18:23.591504-05:00] FIN verificar_base
+[2026-11-30T11:18:23.591558-05:00] INICIO correlaciones_originales
+[2026-11-30T11:18:24.928089-05:00] FIN correlaciones_originales
+[2026-11-30T11:18:24.928129-05:00] INICIO auditoria_influencia
+[2026-11-30T11:18:29.549934-05:00] FIN auditoria_influencia
+[2026-11-30T11:18:29.549966-05:00] INICIO correlaciones_corregidas
+[2026-11-30T11:18:31.082425-05:00] FIN correlaciones_corregidas
+[2026-11-30T11:18:31.082479-05:00] INICIO riesgo_y_diversificacion
+[2026-11-30T11:18:31.238665-05:00] FIN riesgo_y_diversificacion
+[2026-11-30T11:18:31.238691-05:00] INICIO sensibilidad_tres_muestras
+[2026-11-30T11:18:32.206622-05:00] FIN sensibilidad_tres_muestras
+[2026-11-30T11:18:32.206670-05:00] INICIO graficos
+[2026-11-30T11:18:35.466682-05:00] FIN graficos
+[2026-11-30T11:18:35.466710-05:00] INICIO comprobar_resultados
+[2026-11-30T11:18:35.752147-05:00] FIN comprobar_resultados
